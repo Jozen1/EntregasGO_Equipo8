@@ -1,0 +1,4 @@
+linea,formato,media,min_obs,media_ge_nominal,pct_bajo_T1,n_bajo_T2,Qn_menos_T,Qn_menos_2T,cumple_media,cumple_T1,cumple_T2,cumple_legal
+L1,0.5,505.71976666666666,499.72,True,0.0,0,485.0,470.0,True,True,True,True
+L2,1.5,1504.6010625000001,1488.8,True,0.0,0,1477.5,1455.0,True,True,True,True
+L2,3.0,3008.50116025641,2974.2,True,0.0,0,2955.0,2910.0,True,True,True,True

@@ -1,0 +1,29 @@
+linea,formato,tramo,subgrupo,semana,turno,sku,X,R,carta,decision
+L1,0.5,Todos,589,8,A (06-14),FUN-B05,502.38,6.5,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L1,0.5,A (06-14),589,8,A (06-14),FUN-B05,502.38,6.5,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,33,1,C (22-06),NEC-D15,1505.64,25.95,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,129,2,C (22-06),NEC-D15,1513.75,9.26,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,250,3,C (22-06),FUN-B15,1510.65,27.57,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,252,3,C (22-06),FUN-B15,1508.44,26.43,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,249,3,C (22-06),FUN-B15,1510.72,28.13,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,564,7,C (22-06),NEC-D15,1512.09,16.26,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,585,7,C (22-06),NEC-D15,1509.91,24.94,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,636,8,C (22-06),FUN-B15,1511.5,13.82,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,670,8,C (22-06),CIT-L15,1508.36,27.27,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,735,9,A (06-14),NEC-D15,1502.86,27.14,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,804,10,C (22-06),FUN-B15,1512.5,9.05,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,828,10,C (22-06),NEC-D15,1511.63,10.87,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,839,10,C (22-06),FUN-B15,1512.95,9.14,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,Todos,840,10,C (22-06),FUN-B15,1504.24,25.83,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,A (06-14),231,3,A (06-14),FUN-B15,1504.26,22.16,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,1.5,A (06-14),735,9,A (06-14),NEC-D15,1502.86,27.14,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,3.0,Todos,57,1,C (22-06),FUN-B30,3023.59,21.08,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,3.0,Todos,203,3,C (22-06),FUN-B30,3010.47,43.43,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,3.0,Todos,300,4,C (22-06),FUN-B30,3021.06,20.58,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,3.0,Todos,395,5,C (22-06),NEC-D30,3005.37,43.67,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,3.0,Todos,407,5,C (22-06),CIT-L30,3010.11,51.49,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,3.0,Todos,719,9,C (22-06),NEC-D30,3005.2,47.79,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,3.0,A (06-14),302,4,A (06-14),FUN-B30,3019.39,24.47,X̄,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,3.0,B (14-22),392,5,B (14-22),CIT-L30,3008.44,42.19,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,3.0,B (14-22),666,8,B (14-22),NEC-D30,3011.73,41.86,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta
+L2,3.0,C (22-06),407,5,C (22-06),CIT-L30,3010.11,51.49,R,señal sin causa asignable explicada: el tramo no se declara estable; investigar en planta

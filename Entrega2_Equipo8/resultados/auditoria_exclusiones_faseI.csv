@@ -1,0 +1,17 @@
+linea,formato,subgrupo,semana,turno,sku,X,R,motivo_estadistico,causa_fisica_confirmada,decision
+L2,1.5,33,1,C (22-06),NEC-D15,1505.642,25.950000000000045,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,1.5,129,2,C (22-06),NEC-D15,1513.752,9.259999999999991,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,1.5,250,3,C (22-06),FUN-B15,1510.648,27.569999999999936,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,1.5,252,3,C (22-06),FUN-B15,1508.444,26.429999999999836,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,1.5,249,3,C (22-06),FUN-B15,1510.722,28.13000000000011,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,1.5,564,7,C (22-06),NEC-D15,1512.086,16.25999999999999,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,1.5,670,8,C (22-06),CIT-L15,1508.356,27.269999999999982,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,1.5,287,4,C (22-06),NEC-D15,1511.316,13.430000000000064,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,1.5,585,7,C (22-06),NEC-D15,1509.914,24.940000000000055,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,1.5,636,8,C (22-06),FUN-B15,1511.502,13.820000000000164,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,1.5,420,5,C (22-06),FUN-B15,1505.014,24.279999999999973,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,3.0,57,1,C (22-06),FUN-B30,3023.5879999999997,21.079999999999927,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,3.0,203,3,C (22-06),FUN-B30,3010.4700000000003,43.429999999999836,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,3.0,300,4,C (22-06),FUN-B30,3021.058,20.579999999999927,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,3.0,395,5,C (22-06),NEC-D30,3005.366,43.66999999999962,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
+L2,3.0,407,5,C (22-06),CIT-L30,3010.112,51.49000000000024,señal en el factor turno C,False,exclusión exploratoria; contrastar con datos sin depurar
