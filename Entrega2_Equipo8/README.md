@@ -2,7 +2,7 @@
 
 Un único notebook calcula los resultados heredados de calidad y pronóstico y resuelve la planificación de las 13 semanas. Los archivos de `Entrega1_Equipo8/` permanecen intactos.
 
-[Abrir en Colab](https://colab.research.google.com/github/Jozen1/EntregasGO_Equipo4/blob/main/Entrega2_Equipo8/Entrega2_Equipo8.ipynb) · [Ver ejecución guardada](Entrega2_Equipo8_ejecutada.ipynb)
+[Abrir en Colab](https://colab.research.google.com/github/Jozen1/EntregasGO_Equipo8/blob/main/Entrega2_Equipo8/Entrega2_Equipo8.ipynb) · [Ver ejecución guardada](Entrega2_Equipo8_ejecutada.ipynb)
 
 ## Ejecución
 
