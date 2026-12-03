@@ -40,7 +40,7 @@ Los datos crudos están en `datos/crudos/` (raíz del repositorio) y no se modif
 
 ## Salidas e interpretación
 
-Las cifras del informe provienen de `Avance2_Equipo8/resultados/`, generadas el 2 de diciembre con `python Entrega2_Equipo8/run.py` (modo completo). La base reproduce exactamente la ejecución guardada en `Entrega2_Equipo8_ejecutada.ipynb` (969.173.184 CLP); algunos escenarios de 90 s pueden diferir entre ejecuciones porque terminan por límite de tiempo.
+Las cifras del informe provienen de `Avance2_Equipo8/resultados/`, generadas el 2 de diciembre con `python Entrega2_Equipo8/run.py` (modo completo). La base reproduce exactamente la ejecución guardada en `Entrega2_Equipo8_ejecutada.ipynb` (969.173.184 CLP); los escenarios de 90 s terminan por límite de tiempo y pueden diferir entre ejecuciones. Las cifras de escenarios del informe (Tabla 3 y §3.3, §5) salen de `Avance2_Equipo8/resultados/corridas.csv`; la ejecución guardada es otra corrida y difiere hasta 4,1 MM CLP en algunos escenarios (servicio +2 pp: +9,88 en `corridas.csv` frente a +14,0 en la ejecución guardada).
 
 `Avance2_Equipo8/resultados/` contiene `corridas.csv`, entorno y hashes; cada escenario tiene configuración, estado, cota, brecha, tiempo, modelo LP y log. Solo las soluciones factibles tienen planes y costos. El costo objetivo incluye la penalización proxy de seguridad; `costo_operativo_clp` la excluye. El servicio semanal FIFO se calcula sobre el pronóstico, no sobre despachos reales.
 
