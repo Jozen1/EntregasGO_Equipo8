@@ -1,13 +1,15 @@
 # Formulación y lectura del modelo
 
+La formulación oficial, con ecuaciones numeradas (1) a (30), está en la sección 2 del informe. Este archivo amplía supuestos y lectura del modelo; usa la misma notación.
+
 ## Unidades y variables
 
 Para SKU i, familia f, línea l y semana t=1,…,13:
 
 - x: producción bruta, cajas; y: binaria de preparación por SKU.
 - I: inventario vendible, cajas; B: demanda atrasada, cajas.
-- U: déficit frente a la meta de seguridad, cajas; z: binaria que distingue inventario de atraso.
-- Q: jarabe mezclado, litros; J: jarabe disponible al cierre, litros; W: activación de mezcla por familia.
+- U: déficit frente a la meta de seguridad, cajas; δ: binaria que distingue inventario de atraso (con_inventario en el código).
+- Q: jarabe mezclado, litros; J: jarabe disponible al cierre, litros; w: activación de mezcla por familia.
 - A: familia activa en una línea; Z: ambos formatos de L2 activos para esa familia.
 - O: horas extra por recurso y semana.
 
@@ -21,7 +23,7 @@ I_i0 viene del CSV y B_i0=0. Se impone que los envíos inferidos, d_it+B_i,t−1
 
 `lote_i y_it ≤ x_it ≤ M_it y_it`.
 
-M se obtiene de la tasa por SKU multiplicada por las horas regulares más extra permitidas menos una preparación de su familia. Es una cota superior individual; las restricciones compartidas siguen siendo necesarias. El inventario máximo se acota por I_i0 más toda la producción vendible acumulable hasta t; el atraso máximo, por toda la demanda llegada hasta t. Estas cotas enlazan z para impedir I>0 y B>0 simultáneamente.
+M se obtiene de la tasa por SKU multiplicada por las horas regulares más extra permitidas menos una preparación de su familia. Es una cota superior individual; las restricciones compartidas siguen siendo necesarias. El inventario máximo se acota por I_i0 más toda la producción vendible acumulable hasta t; el atraso máximo, por toda la demanda llegada hasta t. Estas cotas enlazan δ para impedir I>0 y B>0 simultáneamente.
 
 La suma de horas de producción x/tasa y preparación no supera horas regulares más O. O está acotada por el CSV. Las mantenciones ya están descontadas: no se restan dos veces. A es el OR de las preparaciones de SKU de la familia/línea; Z es el AND de los dos formatos de L2. Una familia activa consume el CIP promedio entrante obtenido de la matriz oficial; ambos formatos de L2 añaden 0,6 h y 38.000 CLP. Se prueba también el máximo entrante en una sensibilidad. Es una aproximación semanal, no una secuencia física detallada.
 
@@ -29,7 +31,7 @@ La suma de horas de producción x/tasa y preparación no supera horas regulares 
 
 `J_ft = J_f,t−1 + Q_f,t−1 − suma_i_en_f(a_i x_it)`.
 
-Q_f0=0: Q de la semana t alimenta envasado a partir de t+1. La mezcla consume Q/tasa más 1,2 h por familia activa. Q se enlaza a W mediante una cota derivada de capacidad. Cobrar CIP incluso a la primera familia es una aproximación conservadora explícita.
+Q_f0=0: Q de la semana t alimenta envasado a partir de t+1. La mezcla consume Q/tasa más 1,2 h por familia activa. Q se enlaza a w mediante una cota derivada de capacidad. Cobrar CIP incluso a la primera familia es una aproximación conservadora explícita.
 
 J_f0 no está en los datos. En la base se fija fuera del optimizador sumando por familia el jarabe para cubrir, al arranque, `max(0,(d_i1+SS_i1−I_i0)/eta_i)`, respetando lote mínimo cuando se requiere producción. Se calcula siempre con servicio y merma base para comparar escenarios, y se exporta. Es un escenario de preparación previa, no una existencia medida ni producción gratuita certificada. La variante J_f0=0 revela la dependencia del arranque. No hay límite de almacenamiento informado; se prueban J=0 y costo de almacenamiento imputado. Se restaura al final al menos J_f13+Q_f13 ≥ J_f0, salvo la sensibilidad sin protección terminal.
 

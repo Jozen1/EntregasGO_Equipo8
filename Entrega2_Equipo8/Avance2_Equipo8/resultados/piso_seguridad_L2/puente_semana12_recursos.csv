@@ -1,0 +1,4 @@
+recurso,t,horas_produccion,horas_preparacion,horas_carga,horas_regular,horas_extra,horas_extra_max,utilizacion_regular,utilizacion_disponible,holgura_horas,costo_hora_extra
+MEZCLA,12,53.8,1.2,55.0,55.0,0.0,10.0,1.0,0.8461538461538461,0.0,121000.0
+L1,12,34.3,5.7,40.0,40.0,0.0,0.0,1.0,1.0,0.0,168000.0
+L2,12,56.499999999999986,7.5,63.999999999999986,48.0,16.0,16.0,1.333333333333333,0.9999999999999998,1.4210854715202004e-14,168000.0

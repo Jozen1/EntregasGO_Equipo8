@@ -2,7 +2,7 @@
 
 Un único notebook calcula los resultados heredados de calidad y pronóstico y resuelve la planificación de las 13 semanas. Los archivos de `Entrega1_Equipo8/` permanecen intactos.
 
-[Abrir en Colab](https://colab.research.google.com/github/Jozen1/EntregasGO_Equipo8/blob/main/Entrega2_Equipo8/Entrega2_Equipo8.ipynb) · [Ver ejecución guardada](Entrega2_Equipo8_ejecutada.ipynb)
+[Abrir en Colab](https://colab.research.google.com/github/Jozen1/EntregasGO_Equipo4/blob/main/Entrega2_Equipo8/Entrega2_Equipo8.ipynb) · [Ver ejecución guardada](Entrega2_Equipo8_ejecutada.ipynb)
 
 ## Ejecución
 
@@ -13,6 +13,20 @@ python Entrega2_Equipo8/run.py
 ```
 
 El ejecutor instala las dependencias fijadas y verifica los datos de `datos/crudos/` contra la revisión docente. En Colab, abrir `Entrega2_Equipo8.ipynb` y seleccionar **Entorno de ejecución → Ejecutar todo**. Fuera del repositorio del equipo, el cuaderno descarga los diez archivos del caso desde la revisión docente fijada. Ambas rutas comprueban las mismas huellas de los archivos. La corrida completa puede tardar varios minutos. El modo `completo` ejecuta base, referencias y sensibilidades. El modo `base` calcula el plan principal.
+
+## Estructura
+
+| Ruta | Contenido |
+|---|---|
+| `run.py`, `requirements.txt` | Punto de entrada único y dependencias fijadas |
+| `Entrega2_Equipo8.ipynb` | Código completo (traspaso de Entrega 1, modelo, verificador y escenarios) |
+| `Entrega2_Equipo8_ejecutada.ipynb` | Ejecución guardada con sus salidas |
+| `Informe_Entrega2_Equipo8.pdf` / `.docx` | Informe |
+| `FORMULACION.md`, `VALIDACION.md` | Supuestos ampliados y validación de la corrida |
+| `resultados/` | Salidas heredadas de Entrega 1 que genera el notebook (ρ, sobrellenado, cartas) |
+| `Avance2_Equipo8/resultados/` | Salidas de la planificación: `corridas.csv`, `base/` y una carpeta por escenario |
+
+Los datos crudos están en `datos/crudos/` (raíz del repositorio) y no se modifican.
 
 ## Modelo y decisiones explícitas
 
@@ -26,6 +40,8 @@ El ejecutor instala las dependencias fijadas y verifica los datos de `datos/crud
 
 ## Salidas e interpretación
 
+Las cifras del informe provienen de `Avance2_Equipo8/resultados/`, generadas el 2 de diciembre con `python Entrega2_Equipo8/run.py` (modo completo). La base reproduce exactamente la ejecución guardada en `Entrega2_Equipo8_ejecutada.ipynb` (969.173.184 CLP); algunos escenarios de 90 s pueden diferir entre ejecuciones porque terminan por límite de tiempo.
+
 `Avance2_Equipo8/resultados/` contiene `corridas.csv`, entorno y hashes; cada escenario tiene configuración, estado, cota, brecha, tiempo, modelo LP y log. Solo las soluciones factibles tienen planes y costos. El costo objetivo incluye la penalización proxy de seguridad; `costo_operativo_clp` la excluye. El servicio semanal FIFO se calcula sobre el pronóstico, no sobre despachos reales.
 
 El verificador reconstruye balances, exclusión inventario/atraso, seguridad y sus déficits, lotes, capacidades, lead time, cartera, terminal y costos. El puente guarda cantidades y horas en `semana12.csv` y `puente_semana12_recursos.csv`. En `puente_semana12_campanas.csv` separa el jarabe disponible para envasar en la semana 12 del jarabe mezclado en esa semana, que se puede usar desde la semana 13. El notebook genera gráficos y un ZIP de las salidas.
@@ -36,4 +52,4 @@ Las sensibilidades registran costo, inventario, horas extra, atraso y servicio. 
 
 Los supuestos faltantes del caso siguen visibles. Los resultados se deben defender bajo esos supuestos. El informe debe declarar la asistencia de IA en programación y revisión, según el enunciado.
 
-La carpeta [traspaso](resultados_verificados/traspaso) conserva las 117 filas de entrada del plan y el error acumulado por SKU. El cuaderno calcula estas tablas a partir de los datos crudos.
+El traspaso de Entrega 1 (117 filas de entrada del plan y el error acumulado por SKU) lo calcula el cuaderno a partir de los datos crudos en cada ejecución.

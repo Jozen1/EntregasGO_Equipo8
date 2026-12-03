@@ -1,0 +1,25 @@
+{
+  "escenario": "base",
+  "estado": "kTimeLimit",
+  "factible": true,
+  "costo_objetivo_clp": 969173184.2593054,
+  "costo_operativo_clp": 966097294.2010078,
+  "cota_solver_clp": 963700625.063272,
+  "brecha_relativa": 0.0056466267174074,
+  "inventario_medio_cajas": 16355.885696951924,
+  "faltante_seguridad_caja_semanas": 2197.064327355409,
+  "atraso_caja_semanas": 0.0,
+  "horas_extra_total": 46.8234843676116,
+  "semana_focal": 12,
+  "fecha_semana_focal": "2026-12-14",
+  "sku_semana12": 9,
+  "produccion_bruta_semana12_cajas": 16338.863358498842,
+  "produccion_vendible_semana12_cajas": 15956.215260111274,
+  "horas_extra_semana12": 11.69758152172383,
+  "fuentes": {
+    "escenarios": "corridas.csv",
+    "semana12": "base/semana12.csv",
+    "recursos_semana12": "base/puente_semana12_recursos.csv",
+    "costos": "base/costos.csv"
+  }
+}

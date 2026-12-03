@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .env
+
+# Archivos que genera la ejecución del notebook
+*.zip
+Entrega2_Equipo8/salidas_avance1b/
+Entrega2_Equipo8/Avance2_Equipo8/*
+!Entrega2_Equipo8/Avance2_Equipo8/resultados/
