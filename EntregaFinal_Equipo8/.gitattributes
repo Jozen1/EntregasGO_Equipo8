@@ -1,0 +1,5 @@
+datos/* -text
+historico/* -text
+*.py text eol=lf
+*.json text eol=lf
+requirements.txt text eol=lf

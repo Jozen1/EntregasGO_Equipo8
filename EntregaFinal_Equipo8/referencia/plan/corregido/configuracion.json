@@ -1,0 +1,34 @@
+{
+  "nombre": "corregido",
+  "semilla": 20261020,
+  "tiempo_limite_s": 600,
+  "brecha_objetivo": 1e-05,
+  "factor_capacidad_mezcla": 1.0,
+  "delta_servicio": 0.0,
+  "factor_penalidad": 1.0,
+  "rho_conservadora": false,
+  "cip_estadistico": "mean",
+  "habilitar_extra_L1": false,
+  "jarabe_inicial_cero": false,
+  "seguridad_estricta": false,
+  "factor_costo_seguridad": 1.0,
+  "cobertura_terminal_semanas": 1.0,
+  "terminal_jarabe": true,
+  "costo_jarabe_imputado": false,
+  "jarabe_sin_acopio": false,
+  "piso_sigma_L2": false,
+  "usar_factor_seguridad": true,
+  "nodos": 350,
+  "correccion": {
+    "L1": {
+      "cip": 4.199999999999999,
+      "formatos": 0,
+      "secuencia": "FUN-B05 NEC-D05 CIT-L05"
+    },
+    "L2": {
+      "cip": 5.199999999999999,
+      "formatos": 3,
+      "secuencia": "CIT-L15 CIT-L30 FUN-B15 FUN-B30 NEC-D30 NEC-D15 FUN-B15b"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "cajas_brutas_reponer": 410.6657420249653,
+  "litros": 3707.328670698682,
+  "mezcla_adicional_h": 1.6118820307385573,
+  "L2_adelanto_h": 0.7935622971242164,
+  "NEC_adelantadas_brutas": 166.64808239608544,
+  "NEC_adelantadas_netas": 162.31992624888056,
+  "extra_L2_S13": 1.1619888553756184,
+  "inventario_CIT_final12": 837.6252973125231,
+  "variable": 1737116.0887656033,
+  "extra_mezcla": 195037.72571936544,
+  "extra_envasado": 328532.59361997223,
+  "inventario": -22579.607006356346,
+  "penalizacion_referencial": 560000.0,
+  "incremento_operativo": 2238106.801098585,
+  "incremento_objetivo": 2798106.801098585
+}

@@ -1,0 +1,29 @@
+{
+  "prefijo": {
+    "L1": [
+      "FUN-B05",
+      "NEC-D05",
+      "CIT-L05"
+    ],
+    "L2": [
+      "CIT-L15",
+      "CIT-L30",
+      "FUN-B15",
+      "FUN-B30",
+      "NEC-D30",
+      "NEC-D15"
+    ],
+    "MEZCLA": [
+      "CIT"
+    ]
+  },
+  "alternativas_factibles": {
+    "L1": 1,
+    "L2": 1,
+    "MEZCLA": 1
+  },
+  "disponible_no_firme": 592.5415371251083,
+  "saldo": 192.54153712510833,
+  "movidas": 0,
+  "costo_interrupcion": 0.0
+}

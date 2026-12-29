@@ -1,0 +1,11 @@
+{
+  "desviacion_preparacion": -320800.0000000033,
+  "costo_operativo_clp": {
+    "diferencia_bruta": 785292.5893566608,
+    "diferencia_neta": 464492.58935666084
+  },
+  "valor_objetivo_clp": {
+    "diferencia_bruta": 600227.8530186415,
+    "diferencia_neta": 279427.8530186415
+  }
+}
