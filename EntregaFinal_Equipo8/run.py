@@ -5,7 +5,7 @@ env=dict(os.environ,MPLBACKEND='Agg',OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1
 env.pop('PYTHONOPTIMIZE',None)
 log=base/'resultados'/'logs'
 log.mkdir(exist_ok=True,parents=True)
-for fase in ('origen','plan','heuristica','cierre','operaciones','resumen'):
+for fase in ('origen','plan','heuristica','cierre','operaciones','continuidad','resumen'):
     t=time.monotonic()
     print('Ejecutando',fase,flush=True)
     with (log/(fase+'.log')).open('w',encoding='utf8') as f:

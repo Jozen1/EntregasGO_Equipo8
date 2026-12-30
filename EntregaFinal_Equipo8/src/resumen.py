@@ -122,3 +122,4 @@ for i,x12,x13,d in [('CIT-L15',0,delta['cajas_brutas_reponer'],400),('NEC-D15',d
         aj.append(dict(sku=i,t=t,produccion_bruta=x,demanda=dem,inventario=inv,faltante_SS=max(0,a.stock_seguridad_cajas-inv)))
     assert abs(inv-a.inventario_cajas)<1e-5
 pd.DataFrame(aj).to_csv(p/'adicional/balance.csv',index=False)
+for escenario_enlace in ('regular','venta'):gantt('../../continuidad/'+escenario_enlace)

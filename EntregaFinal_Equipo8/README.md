@@ -10,6 +10,21 @@ El [cuaderno ejecutado](EntregaFinal_Equipo8.ipynb) permite leer las tablas y la
 
 El cuaderno descarga los insumos de la revisión `c4f7602` y comprueba su integridad. Usa el entorno científico de Colab e instala las versiones indicadas de PuLP, HiGHS y statsmodels cuando se necesitan. Los resultados pueden variar con las versiones del entorno y el límite de búsqueda. La ejecución de referencia con dependencias fijadas se conserva a continuación.
 
+## Programa recomendado
+
+El [informe](Informe_Entrega3_Equipo8.pdf) distingue el plan táctico, la comparación de reglas con equipos limpios y la ejecución que hereda el estado de la semana anterior. El bloque 5 del cuaderno reproduce esta última. Los archivos de `programa/corregido` conservan el comparador con arranque limpio.
+
+| Decisión | Comparación | Evidencia |
+|---|---|---|
+| Preparar la semana 12 | E2 presupuestó 15,6 h. Con equipos limpios se requieren 12,4 h. Al heredar cítrico en L1 se requieren 13,4 h. | [Secuencia de las semanas 11 a 13](referencia/continuidad/enlace.csv) |
+| Liberar los pedidos | Los 15 pedidos quedan listos a tiempo con media hora extra de L1 el lunes y otra el martes. | [Gantt regular](referencia/continuidad/regular/gantt.png) y [pedidos](referencia/continuidad/regular/pedidos.csv) |
+| Atender a Retail A | Verificar 400 cajas libres en Bodega. Si la venta es adicional, la reposición cuesta $2.230.334 frente a $2.238.107 con el supuesto agregado. | [Gantt con venta adicional](referencia/continuidad/venta/gantt.png), [pedidos](referencia/continuidad/venta/pedidos.csv) y [costos en CLP](referencia/continuidad/comparacion.json) |
+| Validar el presupuesto | El costo operativo táctico de $965.343.286 pasa a $965.091.086 más una hora extra de L1. La ventaja depende de que su tarifa sea inferior a $252.200. | [Cambios de limpieza y horas por recurso](referencia/continuidad/enlace.csv) |
+
+El enlace fija un cierre posible de la semana 10 y mantiene las cantidades del plan regular. Antes de liberar se deben confirmar estado de los recursos, turnos, jarabe, rendimiento y stock disponible. La reparación de la venta adicional es factible bajo esos supuestos. No se demuestra que sea la de menor costo.
+
+Para evaluar la reserva se mide la [influencia de cada semana](referencia/continuidad/promociones.csv) y el [saldo al acumular errores](referencia/continuidad/estres.csv). La cobertura de errores individuales no equivale al nivel de servicio de un plan congelado. Se incluyen pruebas de [merma](referencia/continuidad/merma.csv) y [jarabe](referencia/continuidad/jarabe.csv).
+
 ## Reproducción
 
 Desde la raíz del repositorio, entrar a la carpeta de la entrega con `cd EntregaFinal_Equipo8`. Todos los comandos siguientes se ejecutan desde esa carpeta. Usar **Python 3.12 de 64 bits** y las versiones de [requirements.txt](requirements.txt). El punto de entrada es [run.py](run.py). No se requiere ejecutar un notebook ni preparar archivos intermedios.
@@ -44,8 +59,8 @@ La carpeta [referencia](referencia) conserva una selección de las salidas de la
 | Calidad y error por horizonte | [Señales](referencia/resumen_senales.csv) y [calibración](referencia/calibracion.csv) |
 | Programa congelado de la entrega anterior | [Brecha histórica](referencia/programa/historico/brecha.csv) |
 | Plan corregido | [Lotes por semana](referencia/plan/corregido/plan_sku.csv) y [costos](referencia/plan/corregido/costos.csv) |
-| Secuenciamiento | [Comparación de reglas](referencia/programa/corregido/comparacion.csv), [pedidos](referencia/programa/corregido/exacto/pedidos.csv) y [Gantt](referencia/programa/corregido/exacto/gantt.png) |
-| Urgencia | [Estado al corte](referencia/programa/corregido/urgencia/estado.json), [órdenes desplazadas](referencia/programa/corregido/desplazamientos.csv), [costo de venta adicional](referencia/programa/corregido/adicional/costo.json) y [Gantt reprogramado](referencia/programa/corregido/adicional/gantt.png) |
+| Secuenciamiento con arranque limpio | [Comparación de reglas](referencia/programa/corregido/comparacion.csv), [pedidos](referencia/programa/corregido/exacto/pedidos.csv) y [Gantt](referencia/programa/corregido/exacto/gantt.png) |
+| Urgencia con arranque limpio | [Estado al corte](referencia/programa/corregido/urgencia/estado.json), [órdenes desplazadas](referencia/programa/corregido/desplazamientos.csv), [costo de venta adicional](referencia/programa/corregido/adicional/costo.json) y [Gantt reprogramado](referencia/programa/corregido/adicional/gantt.png) |
 | Integración | [Brecha corregida](referencia/programa/corregido/brecha.csv) y [comparación económica](referencia/puente_economico.json) |
 
 Los archivos de [datos](datos) son los originales del caso. La carpeta [historico](historico) contiene los insumos congelados de E2, incluidas sus versiones de referencia. Para instalar la entrega final se usa exclusivamente el archivo de dependencias situado junto a `run.py`.
@@ -58,6 +73,7 @@ Los archivos de [datos](datos) son los originales del caso. La carpeta [historic
 |Plan táctico y escenarios|src/modelo.py, plan.py, verificar.py|resultados/plan/base y otras carpetas por escenario|
 |Política independiente|src/heuristica.py|resultados/plan/referencia|
 |Secuencia inicial, cambio de lotes y nueva resolución|src/programa.py, ensayo.py, cierre.py|resultados/plan/corregido, incluyendo modelo.lp y solver.log|
+|Enlace entre semanas y pruebas de sensibilidad|src/continuidad.py|resultados/continuidad|
 |Despacho y urgencia|src/operaciones.py y control.py|resultados/programa/historico, base y corregido|
 |Calibración, trazabilidad, Gantt y variante sin interrupción de CIP|src/resumen.py|resultados/calibracion.csv, resumen.csv, puente_economico.json y huellas.txt|
 
@@ -77,7 +93,7 @@ Una vez finalizado `python run.py`, para volver a comprobar las tablas de tiempo
 
 config.json fija semilla, límite y opciones tácticas. Los escenarios están en plan.py. El pronóstico tiene su propio bloque CFG en origen.py y semilla 20261014. El modelo usa 20261020. Los datos de capacidad definen fecha, costo, tasa y límites. El horizonte oficial de 13 semanas, la semana 12, los nueve SKU, la ventana de lunes a viernes, el corte a las 57 h y la composición del pedido son específicos de este caso. programa.py contiene el calendario y las transiciones, ensayo.py define el fraccionamiento y operaciones.py documenta las dos lecturas del pedido. Los supuestos no constituyen un motor genérico para cualquier planta. Al cambiar el caso hay que revisar sus reglas físicas y sus verificaciones.
 
-El programa base admite suspensión al cierre. Si las limpiezas deben completarse en el mismo día, los archivos continuo.csv desplazan antes del lunes una hora de L1 desde el viernes al lunes y, para la venta adicional, 0,51 h de mezcla del viernes al miércoles. Se requiere flexibilidad semanal. Los equipos parten limpios y se permite disponer de producción parcial conforme. Se registran cajas equivalentes, con fracciones por rendimiento esperado. Un despacho físico requiere comprobar el conteo entero y calidad reales.
+El programa base admite suspensión al cierre. Si las limpiezas deben completarse en el mismo día, los archivos continuo.csv desplazan antes del lunes una hora de L1 desde el viernes al lunes y, para la venta adicional, 0,51 h de mezcla del viernes al miércoles. Se requiere flexibilidad semanal. En ese comparador los equipos parten limpios y se permite disponer de producción parcial conforme. Se registran cajas equivalentes, con fracciones por rendimiento esperado. Un despacho físico requiere comprobar el conteo entero y calidad reales.
 
 En programa/corregido/urgencia se reasignan 400 cajas si la venta ya estaba prevista. Se supone prioridad 5 para el nuevo compromiso y tarifa proporcional al peso. No inciden con tardanza nula. desplazamientos.csv comprueba las 15 órdenes originales. En adicional se conserva la liberación al corte y se calcula la reparación S12–S13 si cambia la demanda. balance.csv recoge solo las filas modificadas, costo.json los cambios y operaciones.csv el nuevo programa. Se verifica la capacidad del lote, la disponibilidad de jarabe y que el trabajo anterior al corte no cambie. No se ha probado que esa reparación tenga costo mínimo.
 

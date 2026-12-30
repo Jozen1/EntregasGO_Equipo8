@@ -39,3 +39,5 @@ def check():
         assert read(R/'plan'/name/'verificacion.json')['factible']
     print('Comparaciones, urgencia y balances comprobados.')
 if __name__=='__main__':check()
+from continuidad import auditar_enlace
+auditar_enlace(BASE)
