@@ -2,6 +2,14 @@
 
 Gestión de Producción de Bienes y Servicios, USACH, segundo semestre de 2026.
 
+## Cuaderno editable
+
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jozen1/EntregasGO_Equipo8/blob/main/EntregaFinal_Equipo8/EntregaFinal_Equipo8.ipynb)
+
+El [cuaderno ejecutado](EntregaFinal_Equipo8.ipynb) permite leer las tablas y las cartas Gantt sin volver a calcularlas. Para experimentar, guardar una copia en Drive y ejecutar todas las celdas en orden en una sesión nueva de Colab con CPU. El índice sigue el informe y las 16 diapositivas. Las celdas contienen el código de los modelos y no importan los módulos locales del equipo.
+
+El cuaderno descarga los insumos de la revisión `c4f7602` y comprueba su integridad. Usa el entorno científico de Colab e instala las versiones indicadas de PuLP, HiGHS y statsmodels cuando se necesitan. Los resultados pueden variar con las versiones del entorno y el límite de búsqueda. La ejecución de referencia con dependencias fijadas se conserva a continuación.
+
 ## Reproducción
 
 Desde la raíz del repositorio, entrar a la carpeta de la entrega con `cd EntregaFinal_Equipo8`. Todos los comandos siguientes se ejecutan desde esa carpeta. Usar **Python 3.12 de 64 bits** y las versiones de [requirements.txt](requirements.txt). El punto de entrada es [run.py](run.py). No se requiere ejecutar un notebook ni preparar archivos intermedios.
